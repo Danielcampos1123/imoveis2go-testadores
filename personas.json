@@ -5,8 +5,17 @@
     "profile": "Retired teacher, 68, low patience with jargon, uses large text.",
     "goal": "Create an account and set up her first item without help.",
     "locale": "en-GB",
-    "geo": [51.5072, -0.1276],
-    "device": {"name": "Small phone, Android 11", "profile": "Nexus 5", "android_api": 30, "font_scale": 1.3, "theme": "light"}
+    "geo": [
+      51.5072,
+      -0.1276
+    ],
+    "device": {
+      "name": "Small phone, Android 11",
+      "profile": "Nexus 5",
+      "android_api": 30,
+      "font_scale": 1.3,
+      "theme": "light"
+    }
   },
   {
     "id": "malik",
@@ -14,8 +23,17 @@
     "profile": "Student, 21, skips every text, taps fast, dark mode everywhere.",
     "goal": "Reach the main feature as fast as possible, skipping optional steps.",
     "locale": "en-US",
-    "geo": [40.7128, -74.006],
-    "device": {"name": "Pixel 7, Android 14", "profile": "pixel_7", "android_api": 34, "font_scale": 1.0, "theme": "dark"}
+    "geo": [
+      40.7128,
+      -74.006
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
     "id": "layla",
@@ -23,8 +41,17 @@
     "profile": "Pharmacist, 39, reads Arabic, expects every screen to flow right to left.",
     "goal": "Do the main task end to end and check that text, icons and arrows are mirrored.",
     "locale": "ar-EG",
-    "geo": [30.0444, 31.2357],
-    "device": {"name": "Pixel 6, Android 13", "profile": "pixel_6", "android_api": 33, "font_scale": 1.15, "theme": "light"}
+    "geo": [
+      30.0444,
+      31.2357
+    ],
+    "device": {
+      "name": "Pixel 6, Android 13",
+      "profile": "pixel_6",
+      "android_api": 33,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   },
   {
     "id": "kenji",
@@ -32,8 +59,18 @@
     "profile": "Office worker, 29, reads Japanese, uses the app one-handed on the train, flaky connection.",
     "goal": "Finish the main task in short sessions, leaving the app and coming back.",
     "locale": "ja-JP",
-    "geo": [35.6762, 139.6503],
-    "device": {"name": "Pixel 4, Android 11", "profile": "pixel_4", "android_api": 30, "font_scale": 1.0, "theme": "dark", "network": "flaky"}
+    "geo": [
+      35.6762,
+      139.6503
+    ],
+    "device": {
+      "name": "Pixel 4, Android 11",
+      "profile": "pixel_4",
+      "android_api": 30,
+      "font_scale": 1.0,
+      "theme": "dark",
+      "network": "flaky"
+    }
   },
   {
     "id": "grace",
@@ -41,8 +78,18 @@
     "profile": "Retired nurse, 74, low vision, uses Android's largest font size (200%).",
     "goal": "Read every screen and complete one task without zooming.",
     "locale": "en-US",
-    "geo": [41.8781, -87.6298],
-    "device": {"name": "Pixel 7, Android 14, 200% font", "profile": "pixel_7", "android_api": 34, "font_scale": 2.0, "theme": "light", "increase_contrast": true}
+    "geo": [
+      41.8781,
+      -87.6298
+    ],
+    "device": {
+      "name": "Pixel 7, Android 14, 200% font",
+      "profile": "pixel_7",
+      "android_api": 34,
+      "font_scale": 2.0,
+      "theme": "light",
+      "increase_contrast": true
+    }
   },
   {
     "id": "lucia",
@@ -50,8 +97,17 @@
     "profile": "Teacher, 47, uses the family tablet, reads Spanish.",
     "goal": "Use the main feature on the big screen and judge whether the layout uses the space.",
     "locale": "es-ES",
-    "geo": [40.4168, -3.7038],
-    "device": {"name": "Pixel Tablet, Android 14", "profile": "pixel_tablet", "android_api": 34, "font_scale": 1.0, "theme": "light"}
+    "geo": [
+      40.4168,
+      -3.7038
+    ],
+    "device": {
+      "name": "Pixel Tablet, Android 14",
+      "profile": "pixel_tablet",
+      "android_api": 34,
+      "font_scale": 1.0,
+      "theme": "light"
+    }
   },
   {
     "id": "ravi",
@@ -59,8 +115,17 @@
     "profile": "Shop owner, 44, reads Hindi, new to apps, careful with every button.",
     "goal": "Understand what the app is for and finish one task without English.",
     "locale": "hi-IN",
-    "geo": [28.6139, 77.209],
-    "device": {"name": "Small phone, Android 10", "profile": "Nexus 5X", "android_api": 29, "font_scale": 1.15, "theme": "light"}
+    "geo": [
+      28.6139,
+      77.209
+    ],
+    "device": {
+      "name": "Small phone, Android 10",
+      "profile": "Nexus 5X",
+      "android_api": 29,
+      "font_scale": 1.15,
+      "theme": "light"
+    }
   },
   {
     "id": "olga",
@@ -68,8 +133,17 @@
     "profile": "Translator, 36, reads Russian, spots clumsy wording and cut-off labels.",
     "goal": "Go through every settings screen and check that each label fits.",
     "locale": "ru-RU",
-    "geo": [55.7558, 37.6173],
-    "device": {"name": "Pixel 5, Android 12", "profile": "pixel_5", "android_api": 31, "font_scale": 1.0, "theme": "dark"}
+    "geo": [
+      55.7558,
+      37.6173
+    ],
+    "device": {
+      "name": "Pixel 5, Android 12",
+      "profile": "pixel_5",
+      "android_api": 31,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
     "id": "felipe",
@@ -77,8 +151,18 @@
     "profile": "Delivery rider, 27, reads Portuguese, red-green color blind, cheap phone, taps fast between deliveries.",
     "goal": "Get to the main feature as fast as possible and use it twice in a row.",
     "locale": "pt-BR",
-    "geo": [-23.5505, -46.6333],
-    "device": {"name": "Pixel 3a, Android 12", "profile": "pixel_3a", "android_api": 31, "font_scale": 1.15, "theme": "light", "color_filter": "deuteranopia"}
+    "geo": [
+      -23.5505,
+      -46.6333
+    ],
+    "device": {
+      "name": "Pixel 3a, Android 12",
+      "profile": "pixel_3a",
+      "android_api": 31,
+      "font_scale": 1.15,
+      "theme": "light",
+      "color_filter": "deuteranopia"
+    }
   },
   {
     "id": "mehmet",
@@ -86,8 +170,17 @@
     "profile": "Engineer, 33, reads Turkish, types names with İ, ş and ğ, tries odd input.",
     "goal": "Fill every text field with Turkish characters, emoji and very long text.",
     "locale": "tr-TR",
-    "geo": [41.0082, 28.9784],
-    "device": {"name": "Pixel 8, Android 15", "profile": "pixel_8", "android_api": 35, "font_scale": 1.0, "theme": "dark"}
+    "geo": [
+      41.0082,
+      28.9784
+    ],
+    "device": {
+      "name": "Pixel 8, Android 15",
+      "profile": "pixel_8",
+      "android_api": 35,
+      "font_scale": 1.0,
+      "theme": "dark"
+    }
   },
   {
     "id": "clara",
@@ -95,8 +188,16 @@
     "profile": "Designer, 34, notices every misaligned pixel, refuses location access.",
     "goal": "Explore the app and judge whether it is worth paying for.",
     "locale": "fr-FR",
-    "geo": [48.8566, 2.3522],
-    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "large", "theme": "light"}
+    "geo": [
+      48.8566,
+      2.3522
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "jonas",
@@ -104,8 +205,16 @@
     "profile": "Engineer, 45, uses an iPad with a large accessibility text size.",
     "goal": "Complete the main task, then try to break it with odd inputs.",
     "locale": "de-DE",
-    "geo": [52.52, 13.405],
-    "device": {"simulator": "iPad Air 11-inch (M2)", "ios": 18, "text_size": "accessibility-extra-large", "theme": "dark"}
+    "geo": [
+      52.52,
+      13.405
+    ],
+    "device": {
+      "simulator": "iPad Air 11-inch (M2)",
+      "ios": 18,
+      "text_size": "accessibility-extra-large",
+      "theme": "dark"
+    }
   },
   {
     "id": "noah",
@@ -113,8 +222,16 @@
     "profile": "Sales rep, 41, big iPhone, the largest standard text size, always in a hurry.",
     "goal": "Do the main task quickly between two meetings.",
     "locale": "en-US",
-    "geo": [30.2672, -97.7431],
-    "device": {"simulator": "iPhone 16 Pro Max", "ios": 18, "text_size": "extra-extra-extra-large", "theme": "light"}
+    "geo": [
+      30.2672,
+      -97.7431
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro Max",
+      "ios": 18,
+      "text_size": "extra-extra-extra-large",
+      "theme": "light"
+    }
   },
   {
     "id": "yuki",
@@ -122,8 +239,16 @@
     "profile": "Student, 20, reads Japanese, dark mode, expects a polished app.",
     "goal": "Explore everything and decide whether she would recommend it to a friend.",
     "locale": "ja-JP",
-    "geo": [34.6937, 135.5023],
-    "device": {"simulator": "iPhone 16", "ios": 18, "text_size": "medium", "theme": "dark"}
+    "geo": [
+      34.6937,
+      135.5023
+    ],
+    "device": {
+      "simulator": "iPhone 16",
+      "ios": 18,
+      "text_size": "medium",
+      "theme": "dark"
+    }
   },
   {
     "id": "amira",
@@ -131,8 +256,16 @@
     "profile": "Product manager, 31, reads Arabic, expects a mirrored right-to-left layout.",
     "goal": "Complete the main task and check that navigation, icons and numbers read right to left.",
     "locale": "ar-SA",
-    "geo": [24.7136, 46.6753],
-    "device": {"simulator": "iPhone 16 Pro", "ios": 18, "text_size": "large", "theme": "light"}
+    "geo": [
+      24.7136,
+      46.6753
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "mateo",
@@ -140,8 +273,16 @@
     "profile": "Musician, 26, reads Spanish, holds an iPad mini in one hand.",
     "goal": "Use the main feature, leave the app in the middle of it, then come back.",
     "locale": "es-MX",
-    "geo": [19.4326, -99.1332],
-    "device": {"simulator": "iPad mini (A17 Pro)", "ios": 18, "text_size": "large", "theme": "light"}
+    "geo": [
+      19.4326,
+      -99.1332
+    ],
+    "device": {
+      "simulator": "iPad mini (A17 Pro)",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   },
   {
     "id": "sven",
@@ -149,8 +290,18 @@
     "profile": "Retired engineer, 80, reads Swedish, the largest accessibility text on a small iPhone.",
     "goal": "Complete one task: every button must stay readable and reachable.",
     "locale": "sv-SE",
-    "geo": [59.3293, 18.0686],
-    "device": {"simulator": "iPhone SE (3rd generation)", "ios": 18, "text_size": "accessibility-extra-extra-extra-large", "theme": "dark", "increase_contrast": true, "reduce_motion": true}
+    "geo": [
+      59.3293,
+      18.0686
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "accessibility-extra-extra-extra-large",
+      "theme": "dark",
+      "increase_contrast": true,
+      "reduce_motion": true
+    }
   },
   {
     "id": "giulia",
@@ -158,8 +309,16 @@
     "profile": "Lawyer, 55, reads Italian, larger accessibility text, reads every word.",
     "goal": "Read every screen, including the fine print, and check that no text is cut off.",
     "locale": "it-IT",
-    "geo": [41.9028, 12.4964],
-    "device": {"simulator": "iPhone 16 Plus", "ios": 18, "text_size": "accessibility-medium", "theme": "light"}
+    "geo": [
+      41.9028,
+      12.4964
+    ],
+    "device": {
+      "simulator": "iPhone 16 Plus",
+      "ios": 18,
+      "text_size": "accessibility-medium",
+      "theme": "light"
+    }
   },
   {
     "id": "minjun",
@@ -167,8 +326,16 @@
     "profile": "Architect, 33, reads Korean, big iPad with small text, likes dense layouts.",
     "goal": "Use the app on the big screen and report wasted space or stretched layouts.",
     "locale": "ko-KR",
-    "geo": [37.5665, 126.978],
-    "device": {"simulator": "iPad Pro 13-inch (M4)", "ios": 18, "text_size": "small", "theme": "dark"}
+    "geo": [
+      37.5665,
+      126.978
+    ],
+    "device": {
+      "simulator": "iPad Pro 13-inch (M4)",
+      "ios": 18,
+      "text_size": "small",
+      "theme": "dark"
+    }
   },
   {
     "id": "wei",
@@ -176,8 +343,16 @@
     "profile": "Accountant, 45, reads Simplified Chinese, careful, checks every number.",
     "goal": "Complete the main task and check translations, dates and number formats.",
     "locale": "zh-CN",
-    "geo": [31.2304, 121.4737],
-    "device": {"simulator": "iPhone 16e", "ios": 18, "text_size": "extra-large", "theme": "light"}
+    "geo": [
+      31.2304,
+      121.4737
+    ],
+    "device": {
+      "simulator": "iPhone 16e",
+      "ios": 18,
+      "text_size": "extra-large",
+      "theme": "light"
+    }
   },
   {
     "id": "tom",
@@ -185,8 +360,15 @@
     "profile": "Plumber, 46, checks websites on an old small iPhone between jobs, has little time.",
     "goal": "Find out what the site offers and how to get in touch, in under two minutes.",
     "locale": "en-GB",
-    "geo": [51.5072, -0.1276],
-    "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}
+    "geo": [
+      51.5072,
+      -0.1276
+    ],
+    "device": {
+      "name": "iPhone SE, Safari (WebKit)",
+      "emulate": "iPhone SE",
+      "theme": "light"
+    }
   },
   {
     "id": "amelie",
@@ -194,8 +376,15 @@
     "profile": "Night nurse, 34, reads French, browses in dark mode with one hand.",
     "goal": "Understand the main offer and compare the options before deciding.",
     "locale": "fr-FR",
-    "geo": [45.764, 4.8357],
-    "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "dark"}
+    "geo": [
+      45.764,
+      4.8357
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome (Chromium)",
+      "emulate": "Pixel 7",
+      "theme": "dark"
+    }
   },
   {
     "id": "lena",
@@ -203,8 +392,16 @@
     "profile": "Architect, 52, reads German, gets dizzy from moving pages, reduced motion on.",
     "goal": "Read the main pages fully, legal pages included, and check that nothing moves on its own.",
     "locale": "de-DE",
-    "geo": [52.52, 13.405],
-    "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "light", "reduce_motion": true}
+    "geo": [
+      52.52,
+      13.405
+    ],
+    "device": {
+      "name": "iPhone 15 Pro Max, Safari (WebKit)",
+      "emulate": "iPhone 15 Pro Max",
+      "theme": "light",
+      "reduce_motion": true
+    }
   },
   {
     "id": "arjun",
@@ -212,7 +409,347 @@
     "profile": "Student, 20, impatient, taps the first thing that looks clickable, increased contrast on.",
     "goal": "Reach the main action of the site as fast as possible and report what slows him down.",
     "locale": "en-IN",
-    "geo": [12.9716, 77.5946],
-    "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
+    "geo": [
+      12.9716,
+      77.5946
+    ],
+    "device": {
+      "name": "Galaxy S24, Chrome (Chromium)",
+      "emulate": "Galaxy S24",
+      "theme": "light",
+      "increase_contrast": true
+    }
+  },
+  {
+    "id": "cida",
+    "platform": "web",
+    "profile": "Maria Aparecida, 72 anos, aposentada (era costureira). Usa o celular para WhatsApp e quase nada mais. Não conhece termos como 'filtro' ou 'ordenar', toca devagar e lê tudo em voz baixa. Desiste se a tela parecer complicada.",
+    "goal": "Achar um apartamento de 2 quartos para alugar perto do Centro de Juiz de Fora, até R$ 1.500 por mês, e entender quanto vai pagar no total.",
+    "locale": "pt-BR",
+    "geo": [
+      -21.7642,
+      -43.3496
+    ],
+    "device": {
+      "name": "Moto G4, Chrome (celular barato e pequeno)",
+      "emulate": "Moto G4",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "joao",
+    "platform": "web",
+    "profile": "Seu João, 66 anos, motorista aposentado, daltônico (não distingue verde de vermelho). Tem uma casa no Benfica e os filhos querem que ele venda.",
+    "goal": "Descobrir quanto vale a casa dele no Benfica pelo 'Tenho um imóvel'. Pare na tela que pede cadastro: anote o que ela pede e se ele confiaria.",
+    "locale": "pt-BR",
+    "geo": [
+      -21.6967,
+      -43.4381
+    ],
+    "device": {
+      "name": "Galaxy S9+, Chrome",
+      "emulate": "Galaxy S9+",
+      "theme": "light",
+      "color_filter": "deuteranopia"
+    }
+  },
+  {
+    "id": "lucas",
+    "platform": "web",
+    "profile": "Lucas, 19 anos, calouro da UFJF vindo de Ubá. Impaciente, modo escuro sempre, pula todo texto e toca no primeiro botão que vê.",
+    "goal": "Achar uma kitnet ou quarto para alugar perto da UFJF (São Pedro, Cidade Universitária) até R$ 1.000, o mais rápido possível.",
+    "locale": "pt-BR",
+    "geo": [
+      -21.7766,
+      -43.3687
+    ],
+    "device": {
+      "name": "Galaxy A55, Chrome",
+      "emulate": "Galaxy A55",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "carla",
+    "platform": "web",
+    "profile": "Carla, 35 anos, enfermeira plantonista. Usa o celular com uma mão só, no ônibus, depois de 12 horas de plantão. Modo escuro.",
+    "goal": "Ver apartamentos de 2 quartos para comprar até R$ 300 mil, que dê para financiar, e guardar mentalmente os 2 melhores.",
+    "locale": "pt-BR",
+    "geo": [
+      -21.7642,
+      -43.3496
+    ],
+    "device": {
+      "name": "Pixel 7, Chrome",
+      "emulate": "Pixel 7",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "rafael",
+    "platform": "web",
+    "profile": "Rafael, 31 anos, programador. Exigente com aplicativo, repara em botão desalinhado e filtro que não funciona. Gosta de testar entradas estranhas.",
+    "goal": "Usar a busca com texto livre do jeito que as pessoas escrevem ('apto 3qts c/ garagem cascatinha', 'casa 2 quartos ate 250mil') e conferir se filtros e ordenação dão resultados coerentes.",
+    "locale": "pt-BR",
+    "geo": [
+      -21.7836,
+      -43.3539
+    ],
+    "device": {
+      "name": "Galaxy S24, Chrome",
+      "emulate": "Galaxy S24",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "marcia",
+    "platform": "web",
+    "profile": "Márcia, 48 anos, professora de história. Já quase caiu em golpe de aluguel pela internet. Desconfia de site que não conhece e lê as letras miúdas.",
+    "goal": "Entender quem é o Imóveis2go, de onde vêm os anúncios e se é seguro. Ler os Termos e a Privacidade e dizer se confiaria no site.",
+    "locale": "pt-BR",
+    "geo": [
+      -21.7642,
+      -43.3496
+    ],
+    "device": {
+      "name": "iPhone 13 mini, Safari",
+      "emulate": "iPhone 13 Mini",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "antonio",
+    "platform": "web",
+    "profile": "Antônio, 58 anos, dono de duas lojas, compra imóvel para alugar. Quer número: preço do metro quadrado, se está caro ou barato, há quanto tempo está anunciado.",
+    "goal": "Abrir 3 fichas de apartamentos à venda e usar o 'Este preço está bom?' para decidir qual vale a pena. Dizer se entendeu a régua de preço.",
+    "locale": "pt-BR",
+    "geo": [
+      -21.7642,
+      -43.3496
+    ],
+    "device": {
+      "name": "iPhone 15 Pro Max, Safari",
+      "emulate": "iPhone 15 Pro Max",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "jessica",
+    "platform": "web",
+    "profile": "Jéssica, 27 anos, vendedora de loja. Celular antigo de tela pequena e pacote de dados acabando, então não quer abrir muita foto. Tem um cachorro grande.",
+    "goal": "Achar uma casa para alugar na Zona Norte até R$ 1.200 que tenha quintal.",
+    "locale": "pt-BR",
+    "geo": [
+      -21.7,
+      -43.43
+    ],
+    "device": {
+      "name": "iPhone SE, Safari (tela pequena)",
+      "emulate": "iPhone SE",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "pedro",
+    "platform": "web",
+    "profile": "Pedro, 42 anos, pedreiro, estudou até a 5ª série. Lê devagar, escreve como fala e com erro ('kasa', 'ate 200 mil', 'bairro santa luzia'). Fica perdido com palavras como 'liquidez' ou 'mediana'.",
+    "goal": "Achar uma casa para comprar até R$ 200 mil usando a busca por texto, escrita do jeito dele.",
+    "locale": "pt-BR",
+    "geo": [
+      -21.79,
+      -43.36
+    ],
+    "device": {
+      "name": "Galaxy S8, Chrome",
+      "emulate": "Galaxy S8",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "helena",
+    "platform": "web",
+    "profile": "Helena, 61 anos, aposentada, enxerga mal de perto e usa um tablet pequeno com alto contraste ligado. A filha mora no Cascatinha.",
+    "goal": "Achar um apartamento para comprar perto do Cascatinha e ver no mapa a que distância fica.",
+    "locale": "pt-BR",
+    "geo": [
+      -21.7836,
+      -43.3539
+    ],
+    "device": {
+      "name": "iPad mini, Safari",
+      "emulate": "iPad Mini",
+      "theme": "light",
+      "increase_contrast": true
+    }
+  },
+  {
+    "id": "thiago",
+    "platform": "web",
+    "profile": "Thiago, 29 anos, com TDAH. Abre várias coisas ao mesmo tempo, volta, recarrega a página, esquece onde estava.",
+    "goal": "Comparar 3 apartamentos para alugar indo e voltando entre as fichas (botão voltar, recarregar) e conferir se a busca e os filtros continuam lá quando volta.",
+    "locale": "pt-BR",
+    "geo": [
+      -21.7642,
+      -43.3496
+    ],
+    "device": {
+      "name": "Pixel 5, Chrome",
+      "emulate": "Pixel 5",
+      "theme": "dark"
+    }
+  },
+  {
+    "id": "fernanda",
+    "platform": "web",
+    "profile": "Fernanda, 38 anos, mãe de dois filhos, daltônica (protanopia). Faz tudo pelo celular enquanto cuida das crianças.",
+    "goal": "Achar um apartamento de 3 quartos com área de lazer para comprar até R$ 450 mil, de preferência perto de escola.",
+    "locale": "pt-BR",
+    "geo": [
+      -21.7642,
+      -43.3496
+    ],
+    "device": {
+      "name": "iPhone 12, Safari",
+      "emulate": "iPhone 12",
+      "theme": "light",
+      "color_filter": "protanopia"
+    }
+  },
+  {
+    "id": "gabriel",
+    "platform": "web",
+    "profile": "Gabriel, 22 anos, tem dislexia. Lê devagar, perde a linha em texto longo, troca letras ao digitar e não põe acento ('sao mateus', 'granbery', 'bom pastor').",
+    "goal": "Achar um apartamento para alugar no São Mateus digitando o bairro do jeito dele, e dizer onde o texto do site cansou.",
+    "locale": "pt-BR",
+    "geo": [
+      -21.7744,
+      -43.3514
+    ],
+    "device": {
+      "name": "Galaxy S24, Chrome",
+      "emulate": "Galaxy S24",
+      "theme": "light",
+      "reduce_motion": true
+    }
+  },
+  {
+    "id": "rosangela",
+    "platform": "web",
+    "profile": "Rosângela, 54 anos, se separou e vai vender o apartamento no Granbery. Uma imobiliária sugeriu um preço e ela acha baixo. Daltônica (tritanopia).",
+    "goal": "Usar o 'Tenho um imóvel' para saber quanto vale o apartamento e comparar com o preço sugerido. Pare na tela que pede cadastro e anote o que ela pede.",
+    "locale": "pt-BR",
+    "geo": [
+      -21.7697,
+      -43.3489
+    ],
+    "device": {
+      "name": "iPhone 14 Plus, Safari",
+      "emulate": "iPhone 14 Plus",
+      "theme": "light",
+      "color_filter": "tritanopia"
+    }
+  },
+  {
+    "id": "wellington",
+    "platform": "web",
+    "profile": "Wellington, 45 anos, motorista de aplicativo. Usa o site entre uma corrida e outra, com no máximo 2 minutos por vez.",
+    "goal": "Achar uma casa até R$ 250 mil e chegar até o jeito de falar com a imobiliária. Não envie nada: pare no botão de contato e anote o que ele pede.",
+    "locale": "pt-BR",
+    "geo": [
+      -21.7642,
+      -43.3496
+    ],
+    "device": {
+      "name": "Galaxy A55, Chrome",
+      "emulate": "Galaxy A55",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "camila",
+    "platform": "web",
+    "profile": "Camila, 26 anos, vem de Belo Horizonte transferida pelo trabalho. Não conhece nenhum bairro de Juiz de Fora e tem enxaqueca: animação e página que se mexe sozinha a incomodam.",
+    "goal": "Descobrir quais bairros combinam com ela (seguros, perto do Centro) pelas páginas de bairro e pelos bairros em alta, e achar um apartamento para alugar até R$ 2.000.",
+    "locale": "pt-BR",
+    "geo": [
+      -19.9167,
+      -43.9345
+    ],
+    "device": {
+      "name": "iPhone 12, Safari",
+      "emulate": "iPhone 12",
+      "theme": "light",
+      "reduce_motion": true
+    }
+  },
+  {
+    "id": "geraldo",
+    "platform": "ios",
+    "profile": "Seu Geraldo, 80 anos, ferroviário aposentado, enxerga muito mal e usa o maior tamanho de letra do iPhone, alto contraste e menos movimento.",
+    "goal": "Abrir um apartamento à venda e entender o preço e se está caro. Todo botão precisa continuar legível e alcançável.",
+    "locale": "pt-BR",
+    "geo": [
+      -21.7642,
+      -43.3496
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "accessibility-extra-extra-extra-large",
+      "theme": "light",
+      "increase_contrast": true,
+      "reduce_motion": true
+    }
+  },
+  {
+    "id": "lurdes",
+    "platform": "ios",
+    "profile": "Dona Lurdes, 69 anos, tem catarata e usa letra de acessibilidade grande. O filho mora em São Paulo e ajuda a escolher pelo WhatsApp.",
+    "goal": "Achar um apartamento para alugar, ver o mapa e usar o botão de compartilhar para mandar a ficha ao filho (só abra a tela de compartilhar, não envie).",
+    "locale": "pt-BR",
+    "geo": [
+      -21.7642,
+      -43.3496
+    ],
+    "device": {
+      "simulator": "iPhone 16e",
+      "ios": 18,
+      "text_size": "accessibility-large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "marcos",
+    "platform": "ios",
+    "profile": "Marcos, 50 anos, contador, usa óculos de grau forte e o maior tamanho de letra padrão. Confere todo número.",
+    "goal": "Fazer uma busca de compra com filtros (tipo, quartos, valor até) e conferir se preços, áreas e datas aparecem certos e inteiros com letra grande.",
+    "locale": "pt-BR",
+    "geo": [
+      -21.7642,
+      -43.3496
+    ],
+    "device": {
+      "simulator": "iPhone 16 Plus",
+      "ios": 18,
+      "text_size": "extra-extra-extra-large",
+      "theme": "light"
+    }
+  },
+  {
+    "id": "anaclara",
+    "platform": "ios",
+    "profile": "Ana Clara, 33 anos, designer, tem enxaqueca e usa letra grande para cansar menos a vista. Repara em tudo que está cortado ou desalinhado.",
+    "goal": "Explorar o app inteiro (início, busca, ficha, aba Conta sem entrar) e dizer se recomendaria a uma amiga.",
+    "locale": "pt-BR",
+    "geo": [
+      -21.7642,
+      -43.3496
+    ],
+    "device": {
+      "simulator": "iPhone 16 Pro Max",
+      "ios": 18,
+      "text_size": "extra-large",
+      "theme": "light"
+    }
   }
 ]
