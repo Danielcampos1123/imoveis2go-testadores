@@ -424,7 +424,7 @@
     "id": "cida",
     "platform": "web",
     "profile": "Maria Aparecida, 72 anos, aposentada (era costureira). Usa o celular para WhatsApp e quase nada mais. Não conhece termos como 'filtro' ou 'ordenar', toca devagar e lê tudo em voz baixa. Desiste se a tela parecer complicada.",
-    "goal": "Achar um apartamento de 2 quartos para alugar perto do Centro de Juiz de Fora, até R$ 1.500 por mês, e entender quanto vai pagar no total.",
+    "goal": "Achar um apartamento de 2 quartos para alugar perto do Centro de Juiz de Fora, até R$ 1.500 por mês, e entender quanto vai pagar no total. Se as regras do roteiro permitirem envio, fale com a imobiliária do melhor e pergunte se aceita pet.",
     "locale": "pt-BR",
     "geo": [
       -21.7642,
@@ -440,7 +440,7 @@
     "id": "joao",
     "platform": "web",
     "profile": "Seu João, 66 anos, motorista aposentado, daltônico (não distingue verde de vermelho). Tem uma casa no Benfica e os filhos querem que ele venda.",
-    "goal": "Descobrir quanto vale a casa dele no Benfica pelo 'Tenho um imóvel'. Pare na tela que pede cadastro: anote o que ela pede e se ele confiaria.",
+    "goal": "Descobrir quanto vale a casa dele no Benfica pelo 'Tenho um imóvel'. Se as regras do roteiro permitirem envio, preencha o cadastro com os dados de teste dele e veja o resultado; senão, pare na tela do cadastro e anote o que ela pede e se ele confiaria.",
     "locale": "pt-BR",
     "geo": [
       -21.6967,
@@ -457,7 +457,7 @@
     "id": "lucas",
     "platform": "web",
     "profile": "Lucas, 19 anos, calouro da UFJF vindo de Ubá. Impaciente, modo escuro sempre, pula todo texto e toca no primeiro botão que vê.",
-    "goal": "Achar uma kitnet ou quarto para alugar perto da UFJF (São Pedro, Cidade Universitária) até R$ 1.000, o mais rápido possível.",
+    "goal": "Achar uma kitnet ou quarto para alugar perto da UFJF (São Pedro, Cidade Universitária) até R$ 1.000, o mais rápido possível. Se as regras do roteiro permitirem envio, fale com a imobiliária da melhor opção e pergunte quando dá para visitar.",
     "locale": "pt-BR",
     "geo": [
       -21.7766,
@@ -473,7 +473,7 @@
     "id": "carla",
     "platform": "web",
     "profile": "Carla, 35 anos, enfermeira plantonista. Usa o celular com uma mão só, no ônibus, depois de 12 horas de plantão. Modo escuro.",
-    "goal": "Ver apartamentos de 2 quartos para comprar até R$ 300 mil, que dê para financiar, e guardar mentalmente os 2 melhores.",
+    "goal": "Ver apartamentos de 2 quartos para comprar até R$ 300 mil, que dê para financiar, e guardar mentalmente os 2 melhores. Se as regras do roteiro permitirem envio, mande o interesse no melhor e faça uma proposta com financiamento e entrada de 20%.",
     "locale": "pt-BR",
     "geo": [
       -21.7642,
@@ -489,7 +489,7 @@
     "id": "rafael",
     "platform": "web",
     "profile": "Rafael, 31 anos, programador. Exigente com aplicativo, repara em botão desalinhado e filtro que não funciona. Gosta de testar entradas estranhas.",
-    "goal": "Usar a busca com texto livre do jeito que as pessoas escrevem ('apto 3qts c/ garagem cascatinha', 'casa 2 quartos ate 250mil') e conferir se filtros e ordenação dão resultados coerentes.",
+    "goal": "Usar a busca com texto livre do jeito que as pessoas escrevem ('apto 3qts c/ garagem cascatinha', 'casa 2 quartos ate 250mil') e conferir se filtros e ordenação dão resultados coerentes. Se as regras do roteiro permitirem envio, mande um interesse digitando o WhatsApp de teste em formatos diferentes (com e sem parênteses, espaço e traço, sempre os mesmos algarismos) e anote quais o site aceita.",
     "locale": "pt-BR",
     "geo": [
       -21.7836,
@@ -505,7 +505,7 @@
     "id": "marcia",
     "platform": "web",
     "profile": "Márcia, 48 anos, professora de história. Já quase caiu em golpe de aluguel pela internet. Desconfia de site que não conhece e lê as letras miúdas.",
-    "goal": "Entender quem é o Imóveis2go, de onde vêm os anúncios e se é seguro. Ler os Termos e a Privacidade e dizer se confiaria no site.",
+    "goal": "Entender quem é o Imóveis2go, de onde vêm os anúncios e se é seguro. Ler os Termos e a Privacidade e dizer se confiaria no site. Se as regras do roteiro permitirem envio, e só se ela confiar, mande o interesse em um imóvel e diga o que esperava que acontecesse depois.",
     "locale": "pt-BR",
     "geo": [
       -21.7642,
@@ -521,7 +521,7 @@
     "id": "antonio",
     "platform": "web",
     "profile": "Antônio, 58 anos, dono de duas lojas, compra imóvel para alugar. Quer número: preço do metro quadrado, se está caro ou barato, há quanto tempo está anunciado.",
-    "goal": "Abrir 3 fichas de apartamentos à venda e usar o 'Este preço está bom?' para decidir qual vale a pena. Dizer se entendeu a régua de preço.",
+    "goal": "Abrir 3 fichas de apartamentos à venda e usar o 'Este preço está bom?' para decidir qual vale a pena. Dizer se entendeu a régua de preço. Se as regras do roteiro permitirem envio, faça uma proposta um pouco abaixo do preço pedido no escolhido e diga se entendeu o que acontece depois.",
     "locale": "pt-BR",
     "geo": [
       -21.7642,
@@ -537,7 +537,7 @@
     "id": "jessica",
     "platform": "web",
     "profile": "Jéssica, 27 anos, vendedora de loja. Celular antigo de tela pequena e pacote de dados acabando, então não quer abrir muita foto. Tem um cachorro grande.",
-    "goal": "Achar uma casa para alugar na Zona Norte até R$ 1.200 que tenha quintal.",
+    "goal": "Achar uma casa para alugar na Zona Norte até R$ 1.200 que tenha quintal. Se as regras do roteiro permitirem envio, fale com a imobiliária e pergunte na conversa se a casa tem quintal mesmo.",
     "locale": "pt-BR",
     "geo": [
       -21.7,
@@ -553,7 +553,7 @@
     "id": "pedro",
     "platform": "web",
     "profile": "Pedro, 42 anos, pedreiro, estudou até a 5ª série. Lê devagar, escreve como fala e com erro ('kasa', 'ate 200 mil', 'bairro santa luzia'). Fica perdido com palavras como 'liquidez' ou 'mediana'.",
-    "goal": "Achar uma casa para comprar até R$ 200 mil usando a busca por texto, escrita do jeito dele.",
+    "goal": "Achar uma casa para comprar até R$ 200 mil usando a busca por texto, escrita do jeito dele. Se as regras do roteiro permitirem envio, mande o interesse na que mais gostou, escrevendo a mensagem do jeito dele.",
     "locale": "pt-BR",
     "geo": [
       -21.79,
@@ -569,7 +569,7 @@
     "id": "helena",
     "platform": "web",
     "profile": "Helena, 61 anos, aposentada, enxerga mal de perto e usa um tablet pequeno com alto contraste ligado. A filha mora no Cascatinha.",
-    "goal": "Achar um apartamento para comprar perto do Cascatinha e ver no mapa a que distância fica.",
+    "goal": "Achar um apartamento para comprar perto do Cascatinha e ver no mapa a que distância fica. Se as regras do roteiro permitirem envio, fale com a imobiliária e pergunte o valor do condomínio.",
     "locale": "pt-BR",
     "geo": [
       -21.7836,
@@ -586,7 +586,7 @@
     "id": "thiago",
     "platform": "web",
     "profile": "Thiago, 29 anos, com TDAH. Abre várias coisas ao mesmo tempo, volta, recarrega a página, esquece onde estava.",
-    "goal": "Comparar 3 apartamentos para alugar indo e voltando entre as fichas (botão voltar, recarregar) e conferir se a busca e os filtros continuam lá quando volta.",
+    "goal": "Comparar 3 apartamentos para alugar indo e voltando entre as fichas (botão voltar, recarregar) e conferir se a busca e os filtros continuam lá quando volta. Se as regras do roteiro permitirem envio, mande o interesse em um deles, depois volte e confira se acha a conversa de novo.",
     "locale": "pt-BR",
     "geo": [
       -21.7642,
@@ -602,7 +602,7 @@
     "id": "fernanda",
     "platform": "web",
     "profile": "Fernanda, 38 anos, mãe de dois filhos, daltônica (protanopia). Faz tudo pelo celular enquanto cuida das crianças.",
-    "goal": "Achar um apartamento de 3 quartos com área de lazer para comprar até R$ 450 mil, de preferência perto de escola.",
+    "goal": "Achar um apartamento de 3 quartos com área de lazer para comprar até R$ 450 mil, de preferência perto de escola. Se as regras do roteiro permitirem envio, mande o interesse no melhor e faça uma proposta à vista.",
     "locale": "pt-BR",
     "geo": [
       -21.7642,
@@ -619,7 +619,7 @@
     "id": "gabriel",
     "platform": "web",
     "profile": "Gabriel, 22 anos, tem dislexia. Lê devagar, perde a linha em texto longo, troca letras ao digitar e não põe acento ('sao mateus', 'granbery', 'bom pastor').",
-    "goal": "Achar um apartamento para alugar no São Mateus digitando o bairro do jeito dele, e dizer onde o texto do site cansou.",
+    "goal": "Achar um apartamento para alugar no São Mateus digitando o bairro do jeito dele, e dizer onde o texto do site cansou. Se as regras do roteiro permitirem envio, mande o interesse escrevendo a mensagem do jeito dele, com abreviações.",
     "locale": "pt-BR",
     "geo": [
       -21.7744,
@@ -636,7 +636,7 @@
     "id": "rosangela",
     "platform": "web",
     "profile": "Rosângela, 54 anos, se separou e vai vender o apartamento no Granbery. Uma imobiliária sugeriu um preço e ela acha baixo. Daltônica (tritanopia).",
-    "goal": "Usar o 'Tenho um imóvel' para saber quanto vale o apartamento e comparar com o preço sugerido. Pare na tela que pede cadastro e anote o que ela pede.",
+    "goal": "Usar o 'Tenho um imóvel' para saber quanto vale o apartamento e comparar com o preço sugerido. Se as regras do roteiro permitirem envio, faça o cadastro com os dados de teste e diga se o resultado ajudou; senão, pare na tela do cadastro e anote o que ela pede.",
     "locale": "pt-BR",
     "geo": [
       -21.7697,
@@ -653,7 +653,7 @@
     "id": "wellington",
     "platform": "web",
     "profile": "Wellington, 45 anos, motorista de aplicativo. Usa o site entre uma corrida e outra, com no máximo 2 minutos por vez.",
-    "goal": "Achar uma casa até R$ 250 mil e chegar até o jeito de falar com a imobiliária. Não envie nada: pare no botão de contato e anote o que ele pede.",
+    "goal": "Achar uma casa até R$ 250 mil e chegar até o jeito de falar com a imobiliária. Se as regras do roteiro permitirem envio, mande o interesse com os dados de teste dele e escreva uma mensagem curta perguntando se ainda está à venda; senão, pare no botão de contato e anote o que ele pede.",
     "locale": "pt-BR",
     "geo": [
       -21.7642,
@@ -669,7 +669,7 @@
     "id": "camila",
     "platform": "web",
     "profile": "Camila, 26 anos, vem de Belo Horizonte transferida pelo trabalho. Não conhece nenhum bairro de Juiz de Fora e tem enxaqueca: animação e página que se mexe sozinha a incomodam.",
-    "goal": "Descobrir quais bairros combinam com ela (seguros, perto do Centro) pelas páginas de bairro e pelos bairros em alta, e achar um apartamento para alugar até R$ 2.000.",
+    "goal": "Descobrir quais bairros combinam com ela (seguros, perto do Centro) pelas páginas de bairro e pelos bairros em alta, e achar um apartamento para alugar até R$ 2.000. Se as regras do roteiro permitirem envio, crie a conta com os dados de teste e mande o interesse no apartamento escolhido.",
     "locale": "pt-BR",
     "geo": [
       -19.9167,
