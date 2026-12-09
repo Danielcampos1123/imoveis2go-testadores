@@ -70,8 +70,14 @@ Web (the site in the phone's browser)
 | marcos | (32) 0000-0019 | marcos@teste.imoveis2go.com |
 | anaclara | (32) 0000-0020 | anaclara@teste.imoveis2go.com |
 
-- Nenhum código de confirmação vai chegar. Ao chegar numa tela que pede código, tire o print, anote se a sua
-  persona entenderia o que fazer e volte. Isso é um resultado, não um bloqueio.
+- O principal desta rodada: chegar à conversa com a imobiliária e MANDAR PELO MENOS UMA MENSAGEM escrita do jeito
+  da sua persona. Depois de mandar, espere alguns segundos, recarregue a conversa e anote se a mensagem continua lá.
+  Reserve ações do seu orçamento para isso: não gaste tudo na busca.
+- Para conversar o site pede uma conta: crie com o nome da persona e os dados de teste da sua linha. A conta já
+  abre na hora, sem código.
+- Nenhum código de confirmação vai chegar. Se aparecer uma tela pedindo código, procure como seguir sem ele
+  ("depois", "pular", fechar, voltar ao imóvel ou à conversa) e continue até a mensagem. Só se não houver jeito
+  nenhum, tire o print, anote o que a persona entenderia e encerre: isso é um resultado.
 - Continuam proibidos: "Anunciar", "Entrar com Google", "Analisar com IA", o botão de WhatsApp e qualquer CPF.
 - Não navegue fora do Imóveis2go: o link do anúncio original pode ser aberto uma vez para conferir que funciona.
 - Erros que só aparecem no console do navegador (Turnstile, fotos bloqueadas) não contam como bloqueio: anote e siga.
